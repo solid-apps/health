@@ -1,0 +1,11 @@
+{
+  "name": "health — your Solid pod",
+  "short_name": "health",
+  "description": "A private health-metrics log on your pod — weight, BP, HR, sleep, water, mood, steps with trends.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fdf2f4",
+  "theme_color": "#e0566b",
+  "icons": [ { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" } ]
+}
